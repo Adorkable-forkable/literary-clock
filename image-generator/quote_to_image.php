@@ -30,7 +30,7 @@ $creditFont = "LinLibertine_RZI";
 $row = 1;
 if (($handle = fopen("quotes.csv", "r")) !== FALSE) {
     $previoustime = null;
-    while (($data = fgetcsv($handle, null, ",")) !== FALSE) {
+    while (($data = fgetcsv($handle, null, "|")) !== FALSE) {
         if($row++ == 1) continue; // skip first row with column titles
         $num = count($data);
         // print_r($data);
