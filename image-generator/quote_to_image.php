@@ -8,12 +8,12 @@ error_reporting(E_ALL);
 ini_set("display_errors", 1);
 ini_set('memory_limit', '2048M');
 
-$screen_width=600;
-$screen_height=800;
+// $screen_width=600;
+// $screen_height=800;
 
 // for Kindle Paperwhite 2
-// $screen_width=758;
-// $screen_height=1024;
+$screen_width=758;
+$screen_height=1024;
 
 $imagenumber = 0;
 $previoustime = 0;
